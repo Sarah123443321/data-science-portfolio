@@ -13,7 +13,7 @@ I am Sarah Spielbauer, a junior at UNC Charlotte. I am originally from Minnesota
 
 [LinkedIn Profile](https://www.linkedin.com/in/sarahspielbauer)
 
-[View My Resume](./sarah's%20resume.png)
+[View My Resume](./sarah'sresume.pdf)
 
 email: sarahspielbauer@icloud.com
 
